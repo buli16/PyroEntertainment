@@ -1,0 +1,27 @@
+{
+    "Weight": 0.7,
+    "Videos": [
+      {
+      "Title": "Rune Casters",
+      "ButtonText": "Register Now",
+      "FileName": "RuneCasters-Backsplash-Portrait",
+      "VideoUrl": "https://drive.google.com/uc?export=download&id=124Gwc7FlKP0GebPt0H-JnLI4CrNhX0Se",
+      "RedirectUrl": "https://www.pyroentertainment.com/rune-casters",
+      "OverlayShowDelayInSeconds": 2,
+      "CloseShowDelayInSeconds": 5,
+      "VideoExtension": 0,
+      "Weight": 0.5
+    },
+    {
+      "Title": "Rune Casters",
+      "ButtonText": "Register Now", 
+      "FileName": "RuneCasters-Backsplash-Landscape",
+      "VideoUrl": "https://drive.google.com/uc?export=download&id=1dhzvYa-umTxXoimNt6ufSs0peGogjx5p",
+      "RedirectUrl": "https://www.pyroentertainment.com/rune-casters",
+      "OverlayShowDelayInSeconds": 2,
+      "CloseShowDelayInSeconds": 5,
+      "VideoExtension": 0,
+      "Weight": 0.5
+    }
+  ]
+}
